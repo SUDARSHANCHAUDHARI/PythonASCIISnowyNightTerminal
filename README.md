@@ -1,5 +1,7 @@
 # PythonASCIISnowyNightTerminal
 
+**Web version:** https://snowynight.sudarshantechlabs.com
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3](https://img.shields.io/badge/python-3-blue) ![Terminal](https://img.shields.io/badge/platform-terminal-lightgrey)
 
 > A quiet city street on a snowy night, drawn in coloured ASCII letters right in your terminal. Snow falls past lit windows and warm street lamps, a black cat waits under a lamp, and now and then the night bus pulls in at the stop.
